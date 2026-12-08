@@ -1,19 +1,26 @@
-<svg viewBox="0 0 1280 720" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+<svg viewBox="0 0 1280 720" width="1280" height="720" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" style="background: transparent; color-scheme: light dark;">
+  <style>
+    .fg    { fill: light-dark(#212121, #ededed); }
+    .muted { fill: light-dark(#555555, #b0b0b0); }
+    .axis  { stroke: light-dark(#555555, #b0b0b0); }
+    .green { fill: light-dark(#5f7a12, #a6c94a); }
+    .warn  { fill: light-dark(#b85450, #f19c99); }
+  </style>
   <defs>
     <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#555555"/>
+      <path d="M0,0 L10,5 L0,10 z" class="muted" fill="#555555"/>
     </marker>
   </defs>
 
   <!-- legend -->
   <rect x="320" y="40" width="28" height="28" rx="6" fill="#fff2cc" stroke="#d6b656" stroke-width="2.5"/>
-  <text x="360" y="63" fill="#212121" font-size="23">démarrage de l'app</text>
+  <text x="360" y="63" class="fg" fill="#212121" font-size="23">démarrage de l'app</text>
   <rect x="640" y="40" width="28" height="28" rx="6" fill="#dae8fc" stroke="#6c8ebf" stroke-width="2.5"/>
-  <text x="680" y="63" fill="#212121" font-size="23">traitement d'une requête</text>
+  <text x="680" y="63" class="fg" fill="#212121" font-size="23">traitement d'une requête</text>
 
   <!-- classic mode -->
-  <text x="60" y="215" fill="#212121" font-size="30" font-weight="700">classique</text>
-  <text x="60" y="248" fill="#555555" font-size="21">à chaque requête</text>
+  <text x="60" y="215" class="fg" fill="#212121" font-size="30" font-weight="700">classique</text>
+  <text x="60" y="248" class="muted" fill="#555555" font-size="21">à chaque requête</text>
 
   <rect x="320" y="180" width="170" height="70" rx="12" fill="#fff2cc" stroke="#d6b656" stroke-width="2.5"/>
   <rect x="490" y="180" width="70" height="70" rx="12" fill="#dae8fc" stroke="#6c8ebf" stroke-width="2.5"/>
@@ -23,8 +30,8 @@
   <rect x="1010" y="180" width="70" height="70" rx="12" fill="#dae8fc" stroke="#6c8ebf" stroke-width="2.5"/>
 
   <!-- worker mode -->
-  <text x="60" y="425" fill="#5f7a12" font-size="30" font-weight="700">worker mode</text>
-  <text x="60" y="458" fill="#555555" font-size="21">une seule fois</text>
+  <text x="60" y="425" class="green" fill="#5f7a12" font-size="30" font-weight="700">worker mode</text>
+  <text x="60" y="458" class="muted" fill="#555555" font-size="21">une seule fois</text>
 
   <rect x="320" y="390" width="170" height="70" rx="12" fill="#fff2cc" stroke="#d6b656" stroke-width="2.5"/>
   <rect x="510" y="390" width="70" height="70" rx="12" fill="#dae8fc" stroke="#6c8ebf" stroke-width="2.5"/>
@@ -37,9 +44,9 @@
   <rect x="1140" y="390" width="70" height="70" rx="12" fill="#dae8fc" stroke="#6c8ebf" stroke-width="2.5"/>
 
   <!-- time axis -->
-  <line x1="320" y1="530" x2="1220" y2="530" stroke="#555555" stroke-width="3" marker-end="url(#ar)"/>
-  <text x="1220" y="565" fill="#555555" font-size="22" text-anchor="end">temps</text>
+  <line x1="320" y1="530" x2="1220" y2="530" class="axis" stroke="#555555" stroke-width="3" marker-end="url(#ar)"/>
+  <text x="1220" y="565" class="muted" fill="#555555" font-size="22" text-anchor="end">temps</text>
 
   <!-- trade-off -->
-  <text x="640" y="660" fill="#b85450" font-size="28" text-anchor="middle">⚠️ l'état reste en mémoire entre les requêtes</text>
+  <text x="640" y="660" class="warn" fill="#b85450" font-size="28" text-anchor="middle">⚠️ l'état reste en mémoire entre les requêtes</text>
 </svg>
